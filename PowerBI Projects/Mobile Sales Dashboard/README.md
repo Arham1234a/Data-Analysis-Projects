@@ -35,7 +35,9 @@ Sales value sums quantity multiplied by unit price for each transaction. Average
 
 ## Data and implementation
 
-The Power BI Masterclass Day 30 practice dataset contains 3,835 transactions and 12 source fields. Power Query imports the Excel workbook. Four DAX measures calculate sales, units, transaction count and average unit price.
+[Download the sales dataset (CSV)](./mobile%20data.csv?raw=true)
+
+`mobile data.csv` contains all 3,835 transactions and 14 original columns from Sheet1 of the Power BI Masterclass workbook `Day - 30 - Mobile Sales Data.xlsx`. Power Query combines Day, Month and Year into Sale Date and expands weekday abbreviations. The dashboard uses the resulting 12 fields. Four DAX measures calculate sales, units, transaction count and average unit price.
 
 | DAX measure | Calculation |
 | --- | --- |
